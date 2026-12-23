@@ -7,7 +7,7 @@ if (!requireNamespace("remotes",     quietly = TRUE)) install.packages("remotes"
 
 cran <- c("tidyverse", "Seurat", "dplyr", "tibble", "tidyr", "ggplot2", "ggrepel",
           "patchwork", "pheatmap", "viridis", "RColorBrewer", "scales",
-          "Matrix", "msigdbr")
+          "Matrix", "msigdbr", "Polychrome", "reticulate")
 bioc <- c("DESeq2", "clusterProfiler", "org.Mm.eg.db", "enrichplot",
           "fgsea", "ComplexHeatmap")
 

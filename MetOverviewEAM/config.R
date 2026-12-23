@@ -49,7 +49,11 @@ METAB_GROUPS <- c("day 0"            = "Healthy",
                   "day 40"           = "EAM",
                   "day 40 metformin" = "Metformin")
 
-for (d in c(CELLCHAT_DIR, DEG_DIR, PATHWAY_DIR, PB_DIR, PLOT_DIR, METAB_OUT))
+## ── Glass Box UMAP (scripts 06–07 + python/run_gbumap.py) ────
+GLASSBOX_DIR  <- file.path(RESULTS_DIR, "glassbox")   # .npy hand-off files + outputs
+GB_NFEATURES  <- 500                                   # number of HVGs fed to the model
+
+for (d in c(CELLCHAT_DIR, DEG_DIR, PATHWAY_DIR, PB_DIR, PLOT_DIR, METAB_OUT, GLASSBOX_DIR))
   dir.create(d, recursive = TRUE, showWarnings = FALSE)
 
 ## ── Helper: load the Seurat object once per session ──────────
