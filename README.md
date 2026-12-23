@@ -16,7 +16,7 @@ All analyses compare three groups of male BALB/c mice:
 |---|---|
 | `Day0_Control` | healthy baseline |
 | `Day40_Control` | untreated EAM, day 40 |
-| `Day40_Metformin` | EAM + metformin (250 mg/kg, oral gavage every other day from day 17), day 40 |
+| `Day40_Metformin` | EAM + metformin, day 40 |
 
 ## Repository layout
 
